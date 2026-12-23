@@ -28,14 +28,14 @@ A tutor application that connects speech-to-text (STT), a chatbot, and text-to-s
 - Type: College group project and independent remake
 - Role: Project manager and QA for the group project; independently remade the application
 - What I learned: Integrating AI components into a single pipeline and coordinating development across modules
-- Demo or code: [Add link](https://github.com/Shianndri-Zanniko/Ai-tutor)
+- Github Repo: [Repo](https://github.com/Shianndri-Zanniko/Ai-tutor)
 
 RF-DETR vs. YOLOv12 for Breast Cancer Research
 A group research project comparing RF-DETR and YOLOv12 on a breast cancer-related computer vision task.
 - Type: College group project
 - Role: Secondary writer; contributed project insights and wrote the opening chapters of the research paper
 - What I learned: Research writing and training computer vision models
-- Paper or code: [Add link](https://ieeexplore.ieee.org/document/11265111)
+- Paper Link: [Paper](https://ieeexplore.ieee.org/document/11265111)
 
 🛠️ Areas I’m Exploring
 - Web application development
